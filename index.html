@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dynamic Island for Windows: Mochi Smart Notch</title>
-<meta name="description" content="Mochi Smart Notch is a Dynamic Island-style notch for Windows 10 and 11. Media controls, quick settings, focus timer, calendar and system stats, one hover away.">
+<meta name="description" content="Mochi Smart Notch is a Dynamic Island-style notch for Windows 10 and 11. Media controls, quick settings, text scanner, focus timer, calendar and system stats, one hover away.">
 <link rel="canonical" href="https://dariyanto.github.io/mochi-smart-notch-releases/">
 <meta name="theme-color" content="#0a0a12">
 <link rel="icon" href="icon.png">
@@ -24,7 +24,7 @@
   "alternateName": "Dynamic Island for Windows",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Windows 10, Windows 11",
-  "description": "A Dynamic Island-style notch for Windows with media controls, quick settings, Bluetooth, clipboard history, a focus timer, a calendar and system stats.",
+  "description": "A Dynamic Island-style notch for Windows with media controls, quick settings, Bluetooth, clipboard history, a text and number scanner, a focus timer, a calendar and system stats.",
   "url": "https://dariyanto.github.io/mochi-smart-notch-releases/",
   "image": "https://dariyanto.github.io/mochi-smart-notch-releases/og.png",
   "author": { "@type": "Person", "name": "Dariyanto Dev" }
@@ -136,6 +136,7 @@
   .hero-shot { margin: 56px auto 0; max-width: 860px; }
   .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .gallery figure { margin: 0; }
+  .gallery figure.full { grid-column: 1 / -1; width: 100%; max-width: 820px; justify-self: center; }
   .gallery figure.wide { grid-column: 1 / -1; width: calc(50% - 10px); justify-self: center; }
   .gallery figcaption { padding: 12px 4px 0; }
   .gallery figcaption b { display: block; font-size: 1rem; letter-spacing: -.01em; }
@@ -161,7 +162,7 @@
   .feature p { margin: 0; color: var(--muted); font-size: .94rem; }
 
   /* dock styles */
-  .dock { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .dock figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 12px 12px 18px; }
   .dock img { display: block; width: 100%; height: auto; border-radius: 10px; margin-bottom: 14px; }
   .dock figcaption { padding: 0 6px; }
@@ -190,6 +191,9 @@
   footer a { text-decoration: none; }
   footer a:hover { color: var(--fg); }
 
+  @media (max-width: 1000px) {
+    .dock { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 760px) {
     .dock, .trust, .gallery { grid-template-columns: 1fr; }
     .gallery figure.wide { width: 100%; }
@@ -225,7 +229,7 @@
     <div class="wrap">
       <span class="eyebrow">A Dynamic Island for Windows 10 and 11</span>
       <h1>Everything you reach for, <em>one hover away</em></h1>
-      <p class="sub">Mochi Smart Notch is a Dynamic Island-style notch for Windows. Dock it to any edge and control media, devices, focus and more without leaving your work.</p>
+      <p class="sub">Mochi Smart Notch is a Dynamic Island-style notch for Windows. Dock it to any edge and control media, devices, focus, scanning and more without leaving your work.</p>
       <div class="cta">
         <a class="btn" id="dl" href="https://github.com/dariyanto/mochi-smart-notch-releases/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>
@@ -251,7 +255,7 @@
     <div class="wrap">
       <div class="head">
         <h2>A Dynamic Island for Windows, with the tools you actually use</h2>
-        <p>Nine tabs that open on hover and get out of the way when you move on.</p>
+        <p>Ten tabs that open on hover and get out of the way when you move on.</p>
       </div>
       <div class="features">
         <article class="feature">
@@ -290,9 +294,14 @@
           <p>Live line charts in Mbps and percent, so you can see what is using your machine right now.</p>
         </article>
         <article class="feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8h8M7 12h10M7 16h6"/></svg></div>
+          <h3>Scan text and numbers</h3>
+          <p>Drag over anything on your screen and read its text, like PowerToys Text Extractor. Calculator mode adds up the numbers it finds: sum, average, min and max, with currency symbols ignored. It runs on your PC with Windows built-in OCR.</p>
+        </article>
+        <article class="feature">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
           <h3>Themes and effects</h3>
-          <p>Pick a theme, add effects like aurora, and tune the look from the settings window.</p>
+          <p>Pick a theme, add effects like aurora, and tune the look and the hover delay from the settings window.</p>
         </article>
         <article class="feature">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
@@ -310,6 +319,10 @@
         <p>Real screenshots, taken from the app running on Windows 11.</p>
       </div>
       <div class="gallery">
+        <figure class="full">
+          <div class="shot"><img src="shots/scan.webp" width="1600" height="900" alt="The Scan tab in calculator mode, showing the sum, average, min and max of four prices read from a receipt on the screen." loading="lazy"></div>
+          <figcaption><b>Scan text and numbers</b><span>Drag over a receipt and get the sum, average, min and max. Currency symbols are ignored.</span></figcaption>
+        </figure>
         <figure>
           <div class="shot"><img src="shots/controls.webp" width="1600" height="900" alt="The Controls tab with mute, lock and screenshot tiles, plus brightness and volume sliders." loading="lazy"></div>
           <figcaption><b>Quick controls</b><span>Mute, lock, screenshot, brightness and volume.</span></figcaption>
@@ -348,6 +361,10 @@
         <figure>
           <img src="shots/dock-pill.webp" width="900" height="405" alt="The pill floating below the top edge of a real desktop." loading="lazy">
           <figcaption><b>Pill</b><span>A floating pill that sizes itself to its content.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="shots/dock-bubble.webp" width="900" height="405" alt="The bubble, a small circle floating below the top edge of a real desktop." loading="lazy">
+          <figcaption><b>Bubble</b><span>The pill as a circle, with a battery ring.</span></figcaption>
         </figure>
         <figure>
           <img src="shots/dock-side.webp" width="900" height="405" alt="The notch docked to the right edge of a real desktop." loading="lazy">
