@@ -54,7 +54,7 @@
 <main>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated 25 October 2026</p>
+    <p class="meta">Last updated 12 December 2026</p>
 
     <div class="summary">
       <p><strong>In short:</strong> Mochi Smart Notch works on your PC and keeps its data there. It has no accounts, no analytics and no advertising, and it does not send what it reads to the developer or to anyone else.</p>
@@ -70,12 +70,14 @@
       <li><strong>Calendar:</strong> appointments from the Windows calendar, so they can be shown by day.</li>
       <li><strong>Bluetooth:</strong> the radio state and the names of paired and nearby devices, so you can connect and pair them.</li>
       <li><strong>Clipboard:</strong> text you copy, so the clipboard history can show it and copy it again.</li>
+      <li><strong>Your screen, only when you use Scan:</strong> pressing <em>Scan area</em> takes a picture of the display your pointer is on, so you can drag over the part to read. The text in that part is recognised on your PC by the OCR built into Windows. The picture is kept in memory only: it is never saved to disk or sent anywhere, and it is gone when you quit the app.</li>
       <li><strong>System state:</strong> CPU, memory and network usage, battery level, volume, brightness and the default audio output device.</li>
       <li><strong>Your Windows user name:</strong> only for the welcome greeting, unless you enter a different name in Settings.</li>
     </ul>
 
     <h2>What the app stores</h2>
     <p>The app keeps your tasks, the events you add, your clipboard history and your settings in a local database on your PC, in the folder <code>%APPDATA%\com.redcircleapps.mochi</code>. This database is not encrypted, so anyone with access to your Windows account can read it. Calendar appointments from Windows, media information and Bluetooth devices are read when needed and are not copied into the database, apart from a short saved list of paired Bluetooth devices.</p>
+    <p>Text mode copies the scanned text to your clipboard, and Calculator mode copies the sum of the numbers. Like anything else you copy, this can appear in the clipboard history and be stored in that database, so clear the history if you scanned something sensitive.</p>
 
     <h2>What leaves your computer</h2>
     <p>Nothing the app reads is transmitted to us or to third parties. The app makes network requests only in these cases:</p>
